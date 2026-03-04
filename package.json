@@ -1,0 +1,17 @@
+{
+  "name": "image-processing-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP server for base64/image conversion and SVG processing",
+  "main": "src/index.mjs",
+  "scripts": {
+    "start": "node src/index.mjs",
+    "test:local": "node test/local-test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.0",
+    "sharp": "^0.34.3",
+    "svgo": "^3.3.2"
+  }
+}
